@@ -1,5 +1,16 @@
 [
   {
+    "name": "Bolo",
+    "description": "Offline dictation and meeting notes.",
+    "image": "https://haider-nawaz.github.io/apps/icons/bolo.webp",
+    "platforms": [
+      {
+        "name": "mac",
+        "link": "https://getboloapp.com/"
+      }
+    ]
+  },
+  {
     "name": "Simple Health",
     "description": "Your health, in plain words.",
     "image": "https://haider-nawaz.github.io/apps/icons/simple-health.webp",
